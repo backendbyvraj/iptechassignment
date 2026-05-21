@@ -1,0 +1,21 @@
+{
+  "name": "clien-open-in-new-tab",
+  "displayName": "Clien: Open In New Tab",
+  "publisher": "your-name",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "activationEvents": [
+    "onCommand:clien.openInNewTab"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "clien.openInNewTab",
+        "title": "Clien: Open In New Tab"
+      }
+    ]
+  }
+}
